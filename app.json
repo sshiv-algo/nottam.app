@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "Nottam",
+    "slug": "nottam",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "android": {
+      "package": "com.sivadev.nottam"
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
